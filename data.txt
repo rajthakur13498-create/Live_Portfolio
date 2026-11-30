@@ -1,0 +1,10 @@
+Name	Age	Gender	City	Occupation	Family Members
+Rahul Sharma	28	Male	Mumbai	Employee	4
+Priya Patil	25	Female	Pune	Teacher	3
+Amit Singh	32	Male	Thane	Business	5
+Sneha Joshi	27	Female	Nashik	Designer	4
+Vikas More	35	Male	Navi Mumbai	Manager	6
+Neha Shah	24	Female	Mumbai	Student	3
+Rohan Gupta	30	Male	Thane	Engineer	5
+Pooja Desai	29	Female	Pune	Accountant	4
+Karan Verma	33	Male	Nashik	Business	7

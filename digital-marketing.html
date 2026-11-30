@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Marketing Experience — Raj Manoj Thakur</title>
+  <meta name="description" content="Digital marketing experience covering Meta Ads, SEO for education brands, social media planning, live events, and Canva content creation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html#top" class="logo">RT</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#skills">Skills</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="digital-marketing.html">Digital Marketing</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span></button>
+  </nav>
+</header>
+
+<main class="page-shell">
+  <section class="wrap page-hero reveal">
+    <div class="eyebrow">Digital Marketing</div>
+    <h1>Growth-focused marketing<br><span>from paid ads to SEO and content.</span></h1>
+    <p class="lead">I’ve worked across performance marketing, SEO, social media execution, live event coordination, and content creation — helping brands grow their visibility and engagement with a practical, results-driven approach.</p>
+    <div class="hero-cta">
+      <a href="index.html#projects" class="btn btn-solid">Back to Portfolio</a>
+      <a href="https://wa.me/918169219587?text=Hello%20Raj%2C%20I%20would%20like%20to%20discuss%20digital%20marketing%20work." class="btn btn-outline">Discuss a Project</a>
+    </div>
+  </section>
+
+  <section class="wrap insight-grid reveal">
+    <div class="insight-card">
+      <div class="eyebrow">Core experience</div>
+      <h3>Marketing work that spans campaigns, content, and growth</h3>
+      <p>I completed a Digital Marketing course at NetTech and use that foundation to support company promotion, communication and digital content activities.</p>
+      <ul class="feature-list">
+        <li>Digital marketing fundamentals and promotion planning</li>
+        <li>Creative and video content support</li>
+        <li>Social media communication and company promotion</li>
+      </ul>
+    </div>
+
+    <div class="insight-card highlight-card">
+      <div class="eyebrow">Highlights</div>
+      <h3>Hands-on experience creating company-focused creative content</h3>
+      <p>My workflow combines digital marketing knowledge, clear communication and visual creativity to produce useful promotional material.</p>
+      <div class="metric-row">
+        <span class="metric-pill">NetTech Digital Marketing</span>
+        <span class="metric-pill">Video Production</span>
+        <span class="metric-pill">Creative Content</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap gallery-section reveal">
+    <div class="section-head">
+      <div class="eyebrow">What I’ve done</div>
+      <h2>Marketing capabilities</h2>
+    </div>
+
+    <div class="service-grid">
+      <article class="insight-card">
+        <h3>Digital promotion support</h3>
+        <p>Apply digital marketing fundamentals to support company promotion and create consistent communication.</p>
+      </article>
+
+      <article class="insight-card">
+        <h3>Marketing fundamentals</h3>
+        <p>Use the concepts and practical knowledge developed through my course at NetTech for promotional activities.</p>
+      </article>
+
+      <article class="insight-card">
+        <h3>Creative communication</h3>
+        <p>Support company communication by preparing suitable creative concepts and promotional material.</p>
+      </article>
+
+      <article class="insight-card">
+        <h3>Video and visual content</h3>
+        <p>Create videos and visual creatives for company promotions and marketing communication.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap spotlight-section reveal">
+    <div class="insight-card highlight-card">
+      <div class="eyebrow">Professional approach</div>
+      <h3>Strategy, execution, and creative support in one place</h3>
+      <p>I enjoy turning ideas into campaigns that are organized, measurable, and visually strong. Whether it is paid marketing, SEO, social media operations, or content production, I focus on helping brands stay visible and relevant.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>© 2026 Raj Manoj Thakur</span>
+  <span>Digital Marketing · SEO · Content · Social Media</span>
+</footer>
+
+<script>
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+  });
+  navLinks.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => navLinks.classList.remove('open'));
+  });
+
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  revealEls.forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>

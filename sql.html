@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend Skills — Raj Manoj Thakur</title>
+  <meta name="description" content="Basic frontend development skills by Raj Manoj Thakur.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html#top" class="logo">RT</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#skills">Skills</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="digital-marketing.html">Digital Marketing</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span></button>
+  </nav>
+</header>
+
+<main class="page-shell">
+  <section class="wrap page-hero reveal">
+    <div class="eyebrow">Frontend Development</div>
+    <h1>Basic frontend skills<br><span>for clean and responsive pages.</span></h1>
+    <p class="lead">I am building practical frontend skills using HTML, CSS and JavaScript, with an interest in creating clear, responsive and easy-to-use web pages.</p>
+    <div class="hero-cta">
+      <a href="index.html#projects" class="btn btn-solid">Back to Portfolio</a>
+      <a href="https://wa.me/918169219587?text=Hello%20Raj%2C%20I%20want%20to%20discuss%20a%20frontend%20project." class="btn btn-outline">Discuss a Project</a>
+    </div>
+  </section>
+
+  <section class="wrap insight-grid reveal">
+    <div class="insight-card">
+      <div class="eyebrow">Frontend</div>
+      <h3>Responsive websites & small web tools</h3>
+      <p>I create simple, accessible frontends using HTML, CSS and JavaScript. I also build small interactive tools and prototypes that integrate with reporting and campaign UX flows.</p>
+      <div class="pill-row">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Responsive Design</span>
+      </div>
+    </div>
+
+    <div class="insight-card highlight-card">
+      <div class="eyebrow">Additional Skills</div>
+      <h3>Computer and creative abilities</h3>
+      <p>Alongside frontend basics, I use MS Office, DTP and basic Tally skills and can create promotional videos and visual content for company communication.</p>
+      <div class="pill-row">
+        <span>Tally</span>
+        <span>MS Office</span>
+        <span>Video Creation</span>
+        <span>Creative Design</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap gallery-section reveal">
+    <div class="section-head">
+      <div class="eyebrow">Selected work</div>
+      <h2>Frontend and Creative Projects</h2>
+    </div>
+    <div class="gallery-grid">
+      <article class="gallery-card">
+        <img src="assets/phpmyadmin.png" alt="Database project screenshot">
+        <div class="gallery-meta">
+          <h3>Basic Web Page</h3>
+          <p>Practice work creating structured and responsive pages with HTML and CSS.</p>
+        </div>
+      </article>
+
+      <article class="gallery-card">
+        <img src="assets/SYV.png" alt="Website project screenshot">
+        <div class="gallery-meta">
+          <h3>Frontend Development</h3>
+          <p>Building clean website layouts and simple interface elements using HTML and CSS.</p>
+        </div>
+      </article>
+
+      <article class="gallery-card">
+        <img src="assets/admin.png" alt="Dashboard screenshot">
+        <div class="gallery-meta">
+          <h3>Creative and Promotion Support</h3>
+          <p>Creating visual content and videos for company promotional communication.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>© 2026 Raj Manoj Thakur</span>
+  <span>Frontend · Creative · Marketing</span>
+</footer>
+
+<script>
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+  });
+  navLinks.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => navLinks.classList.remove('open'));
+  });
+
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  revealEls.forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>
